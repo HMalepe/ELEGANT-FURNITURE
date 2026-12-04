@@ -17,8 +17,3 @@ export function whatsappLink(message: string): string {
   if (!site.whatsapp) return "#contact";
   return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
 }
-
-export function whatsappDisplay(): string {
-  if (!site.whatsapp) return "[YOUR WHATSAPP NUMBER]";
-  return `+${site.whatsapp}`;
-}
