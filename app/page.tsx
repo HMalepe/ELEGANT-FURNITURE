@@ -134,7 +134,7 @@ export default function Home() {
           <h2 className="m-0 text-[clamp(40px,7vw,112px)] font-bold leading-[0.98] tracking-[-0.045em]">Got a space to fill?</h2>
           <div className="flex flex-col">
             <ContactRow label="WhatsApp" href={site.whatsapp ? whatsappLink("Hi Elegant Furniture!") : undefined} value={whatsappDisplay()} top="border-ink" />
-            <ContactRow label="Email" href={site.email ? `mailto:${site.email}` : undefined} value={site.email || "[YOUR EMAIL ADDRESS]"} top="border-rule" />
+            {site.email && <ContactRow label="Email" href={`mailto:${site.email}`} value={site.email} top="border-rule" />}
             <ContactRow label="Instagram" href={site.instagramUrl} value={`@${site.instagramHandle}`} top="border-rule" last />
           </div>
         </section>

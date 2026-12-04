@@ -6,7 +6,7 @@
 export const site = {
   name: "Elegant Furniture",
   tagline: "Elegant furniture. Locally made.",
-  whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(/\D/g, ""),
+  whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "27691019832").replace(/\D/g, ""),
   email: process.env.NEXT_PUBLIC_EMAIL ?? "",
   instagramHandle: "elegant_furniture_locally_made",
   instagramUrl: "https://www.instagram.com/elegant_furniture_locally_made",
